@@ -2,11 +2,11 @@
 `public static void register(ServerWorld world, Block block, BlockFib fib)`
 **Parameters**
 
-  world - the world you want this Fib to be applied to
+&nbsp;&nbsp;world - the world you want this Fib to be applied to
 
-  block - the block you want to be fibbed
+&nbsp;&nbsp;block - the block you want to be fibbed
 
-  fib   - the BlockFib object or lambda expression that represents your fib
+&nbsp;&nbsp;fib   - the BlockFib object or lambda expression that represents your fib
 
 Example:
 ```
