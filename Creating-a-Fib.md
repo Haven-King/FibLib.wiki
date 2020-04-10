@@ -1,12 +1,9 @@
 # Creating a BlockFib
 `public static void register(ServerWorld world, Block block, BlockFib fib)`
 **Parameters**
-
-&nbsp;&nbsp;world - the world you want this Fib to be applied to
-
-&nbsp;&nbsp;block - the block you want to be fibbed
-
-&nbsp;&nbsp;fib   - the BlockFib object or lambda expression that represents your fib
+<br>&nbsp;&nbsp;world - the world you want this Fib to be applied to
+<br>&nbsp;&nbsp;block - the block you want to be fibbed
+<br>&nbsp;&nbsp;fib   - the BlockFib object or lambda expression that represents your fib
 
 Example:
 ```
