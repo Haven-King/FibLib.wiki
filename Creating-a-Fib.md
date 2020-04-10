@@ -7,16 +7,16 @@
 
 Example:
 ```
-  FibLib.register(world, Blocks.GRASS_BLOCK, 
-    (state, player) -> Blocks.SAND.getDefaultState()
-  );
+FibLib.register(world, Blocks.GRASS_BLOCK, 
+  (state, player) -> Blocks.SAND.getDefaultState()
+);
 ```
 
 This will display all grass blocks as sand blocks to all players. This, however, is only useful for static fibs. What if we want to fib to only *specific* players?
 ```
-  FibLib.register(world, Blocks.GRASS_BLOCK, 
-    (state, player) -> player.experienceLevel > 5 ? state : Blocks.SAND.getDefaultState()
-  );
+FibLib.register(world, Blocks.GRASS_BLOCK, 
+  (state, player) -> player.experienceLevel > 5 ? state : Blocks.SAND.getDefaultState()
+);
 ```
 
 Now we will show sand to players level 5 and below, and grass to players above level five. This has the potential to be very useful, but with one small problem. Because FibLib is entirely server-side the client never knows when to fetch the updated blocks, so we have to create a Mixin as such:
