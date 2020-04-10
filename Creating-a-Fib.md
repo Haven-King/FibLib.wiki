@@ -12,7 +12,7 @@ Example:
   );
 ```
 
-This will display all grass blocks as sand blocks to all players. This, however, is only useful for static fibs. What if want to fib to only *specific* players?
+This will display all grass blocks as sand blocks to all players. This, however, is only useful for static fibs. What if we want to fib to only *specific* players?
 ```
   FibLib.register(world, Blocks.GRASS_BLOCK, 
     (state, player) -> player.experienceLevel > 5 ? state : Blocks.SAND.getDefaultState()
